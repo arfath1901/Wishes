@@ -1,0 +1,54 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pink:#ff5d91;--deep:#b83268;--ink:#74334f}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#ffe0ec,#fff0f5,#ffd6e7);overflow-x:hidden;min-height:100vh}
+button{font:inherit;cursor:pointer;border:0}
+.screen{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:25px;position:relative}
+.hidden{display:none!important}
+.card{width:100%;max-width:620px;padding:clamp(28px,5vw,50px) 30px;text-align:center;background:#ffffffed;border:1px solid #fff;border-radius:30px;box-shadow:0 15px 50px #b432641f;animation:appear .8s ease}
+.emoji{font-size:58px;margin-bottom:15px}
+.subtitle{color:#d63384;font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font:clamp(2rem,6vw,3rem) Georgia,serif;color:#b83268;margin:18px 0}
+h2{color:#d63384;margin:18px 0}
+.description,.intro{line-height:1.85;margin:18px auto;max-width:680px;color:#765267}
+.buttons{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px}
+button{padding:13px 30px;border-radius:50px;font-weight:750;transition:transform .25s,box-shadow .25s}
+button:hover{transform:translateY(-3px)}
+.yes{background:linear-gradient(135deg,#ff6c9f,#d63384);color:#fff;box-shadow:0 6px 20px #ffb6d0}
+.no{background:#fff;color:#b83268;border:2px solid #ffd0e0}
+.response{min-height:34px;margin-top:22px;color:#d63384;font-weight:700;line-height:1.6}
+.birthday-header{text-align:center;padding:65px 20px 25px}
+.wish-box,.final-letter{width:min(760px,calc(100% - 36px));margin:35px auto;padding:32px;background:#fff;border-radius:25px;box-shadow:0 10px 35px #b4326418}
+.wish-box p,.final-letter p{font:18px/1.9 Georgia,serif;white-space:pre-line}
+.memories-section{text-align:center;padding:45px 20px}
+.memories-section>h2{font:clamp(2rem,5vw,2.8rem) Georgia,serif;color:#b83268}
+.gallery{max-width:1100px;margin:38px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;text-align:left}
+.memory-card{background:#fff;padding:13px;border-radius:20px;box-shadow:0 10px 30px #b4326418;transition:transform .3s}
+.memory-card:hover{transform:translateY(-7px) rotate(.5deg)}
+.memory-card img{display:block;width:100%;height:280px;object-fit:cover;border-radius:14px;background:#ffe5ef}
+.memory-card h3{color:#d63384;margin:16px 8px 8px;font-size:19px}
+.memory-card p{margin:0 8px 12px;line-height:1.7;color:#765267}
+.final-letter{text-align:center;margin-top:55px;margin-bottom:35px}
+.final-letter h3{color:#d63384;margin-top:25px}
+footer{text-align:center;padding:25px;color:#b83268;font-weight:700}
+.cake-card{max-width:650px}
+.cake-scene{width:280px;height:270px;margin:22px auto 10px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;filter:drop-shadow(0 12px 10px #a8325c20)}
+.cake-bottom,.cake-middle,.cake-top{position:relative;background:linear-gradient(90deg,#e98aa9,#ffc1d4 45%,#e98aa9);border:2px solid #dc789c}
+.cake-bottom{width:245px;height:75px;border-radius:12px 12px 22px 22px;z-index:2}
+.cake-middle{width:210px;height:62px;border-radius:12px 12px 18px 18px;margin-bottom:-2px;z-index:3}
+.cake-top{width:175px;height:28px;border-radius:50% 50% 12px 12px;margin-bottom:-2px;z-index:4;background:#ffd6e4}
+.icing{position:absolute;left:0;right:0;top:0;height:17px;border-radius:50%;background:#fff0f5;border-bottom:3px solid #f5a9c4}
+.plate{width:275px;height:15px;border-radius:50%;background:linear-gradient(#fff,#e7b6c9);position:absolute;bottom:-3px;z-index:1}
+.candles{position:absolute;z-index:6;top:57px;display:flex;gap:27px}
+.candle{width:13px;height:57px;border-radius:4px 4px 2px 2px;background:repeating-linear-gradient(135deg,#fff 0 7px,#ff75a5 7px 13px);position:relative;box-shadow:inset -3px 0 3px #d65b86}
+.flame{position:absolute;width:17px;height:25px;left:-2px;top:-26px;border-radius:50% 50% 45% 45%;background:radial-gradient(ellipse at 50% 70%,#fff9b0 0 18%,#ffbd38 40%,#ff7a26 75%);transform-origin:50% 90%;filter:drop-shadow(0 0 8px #ffb52e);animation:flicker .65s infinite alternate}
+.candle.out .flame{display:none}
+.candle.out:after{content:"";position:absolute;top:-8px;left:5px;width:3px;height:9px;background:#6d5260;border-radius:2px}
+@keyframes flicker{from{transform:rotate(-7deg) scale(.95)}to{transform:rotate(7deg) scale(1.08)}}
+.blow-button{margin-top:8px}
+.music-note{margin-top:10px;color:#d63384;font-weight:700}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.heart{position:absolute;bottom:-40px;animation:float 8s linear forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes smokeUp{0%{opacity:.8;transform:translateY(0) scale(.7)}100%{opacity:0;transform:translateY(-28px) scale(1.5)}}
+@media(max-width:600px){.card{padding:30px 20px}.memory-card img{height:250px}.wish-box,.final-letter{padding:25px 20px}.cake-scene{transform:scale(.9);margin-top:5px;margin-bottom:0}}

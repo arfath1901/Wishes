@@ -1,0 +1,1 @@
+Copy photo1.jpg through photo5.jpg into this folder. These will be displayed in the memory gallery.
